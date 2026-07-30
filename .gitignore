@@ -1,0 +1,4 @@
+
+# Local Azure environment configuration
+infrastructure/parameters/*.env
+!infrastructure/parameters/*.env.example
