@@ -1,0 +1,85 @@
+{
+    "name": "ds_mysql_source_table",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_azure_mysql_source",
+            "type": "LinkedServiceReference"
+        },
+        "parameters": {
+            "p_table_name": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "AzureMySqlTable",
+        "schema": [
+            {
+                "name": "customer_id",
+                "type": "bigint",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "first_name",
+                "type": "varchar",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "last_name",
+                "type": "varchar",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "email",
+                "type": "varchar",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "phone",
+                "type": "varchar",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "date_of_birth",
+                "type": "date",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "customer_status",
+                "type": "enum",
+                "precision": 0,
+                "scale": 0
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "precision": 0,
+                "scale": 6
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "precision": 0,
+                "scale": 6
+            },
+            {
+                "name": "is_deleted",
+                "type": "tinyint",
+                "precision": 0,
+                "scale": 0
+            }
+        ],
+        "typeProperties": {
+            "tableName": {
+                "value": "@dataset().p_table_name",
+                "type": "Expression"
+            }
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

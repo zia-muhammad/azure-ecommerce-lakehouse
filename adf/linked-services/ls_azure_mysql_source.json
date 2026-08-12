@@ -1,0 +1,19 @@
+{
+    "name": "ls_azure_mysql_source",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureMySql",
+        "typeProperties": {
+            "connectionString": "Server=mysql-ecommerce-dev-neu-001.mysql.database.azure.com;Port=3306;Database=ecommerce;UID=adf_reader;SSLMode=1;UseSystemTrustStore=0",
+            "password": {
+                "type": "AzureKeyVaultSecret",
+                "store": {
+                    "referenceName": "ls_azure_key_vault",
+                    "type": "LinkedServiceReference"
+                },
+                "secretName": "mysql-adf-new-reader-password"
+            }
+        }
+    }
+}

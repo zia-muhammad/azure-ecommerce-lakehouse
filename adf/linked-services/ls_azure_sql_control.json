@@ -1,0 +1,15 @@
+{
+    "name": "ls_azure_sql_control",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureSqlDatabase",
+        "typeProperties": {
+            "server": "sql-ecommerce-dev-weu-001.database.windows.net",
+            "database": "sqldb-ecommerce-control-dev",
+            "encrypt": "mandatory",
+            "trustServerCertificate": false,
+            "authenticationType": "SystemAssignedManagedIdentity"
+        }
+    }
+}

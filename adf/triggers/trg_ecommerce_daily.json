@@ -1,0 +1,32 @@
+{
+    "name": "trg_ecommerce_daily",
+    "properties": {
+        "annotations": [],
+        "runtimeState": "Started",
+        "pipelines": [
+            {
+                "pipelineReference": {
+                    "referenceName": "pl_ecommerce_end_to_end",
+                    "type": "PipelineReference"
+                }
+            }
+        ],
+        "type": "ScheduleTrigger",
+        "typeProperties": {
+            "recurrence": {
+                "frequency": "Day",
+                "interval": 1,
+                "startTime": "2026-08-12T12:00:00",
+                "timeZone": "W. Europe Standard Time",
+                "schedule": {
+                    "minutes": [
+                        0
+                    ],
+                    "hours": [
+                        12
+                    ]
+                }
+            }
+        }
+    }
+}

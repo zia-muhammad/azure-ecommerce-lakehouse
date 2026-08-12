@@ -1,0 +1,19 @@
+{
+    "name": "ls_azure_databricks",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureDatabricks",
+        "typeProperties": {
+            "domain": "https://adb-7405614451948374.14.azuredatabricks.net",
+            "accessToken": {
+                "type": "AzureKeyVaultSecret",
+                "store": {
+                    "referenceName": "ls_azure_key_vault",
+                    "type": "LinkedServiceReference"
+                },
+                "secretName": "databricks-adf-access-token"
+            }
+        }
+    }
+}
